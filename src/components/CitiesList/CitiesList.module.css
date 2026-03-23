@@ -1,0 +1,47 @@
+.list::-webkit-scrollbar {
+    display: none;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding: 20px;
+    overflow-y: scroll;
+}
+
+.backButton{
+    padding: 20px 13px 0;
+    display: none;
+    gap: 12px;
+    color: #0052C2;
+    cursor: pointer;
+}
+.backButton:active{
+    background-color: #9ebaba;
+}
+
+.divider {
+    height: 1px;
+    margin: 20px;
+    width: 100%;
+    background-color: #ddd;
+}
+
+.notFound{
+    text-align: center;
+    padding: 20px;
+}
+
+@media screen and (max-width: 960px) {
+    .backButton{
+        display: flex;
+    }
+    .list {
+        height: 100%;
+        flex-grow: 1;
+        min-width: 100%;
+        margin-top: 12px;
+        padding: 0;
+    }
+}

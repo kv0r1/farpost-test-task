@@ -1,0 +1,29 @@
+.searchWrapper {
+    position: relative;
+    max-width: 368px;
+    width: 100%;
+}
+
+.searchIcon{
+    width: 13px;
+    aspect-ratio: 1;
+    position: absolute;
+    top: 50%;
+    left: 13px;
+    transform: translateY(-50%);
+}
+.searchInput{
+    width: 100%;
+    transition: .2s;
+    padding: 8px 36px;
+    font-size: 16px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    border-radius: 4px;
+    box-shadow: #C6C6C6 0 0 0 1px;
+
+}
+.searchInput:focus{
+    box-shadow: #0099FF 0 0 5px 1px;
+}

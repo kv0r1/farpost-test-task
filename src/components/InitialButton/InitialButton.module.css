@@ -1,0 +1,29 @@
+.wrapper{
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    gap: 31px;
+}
+
+
+.button{
+    cursor: pointer;
+    border-radius: 4px;
+    padding: 8px 22px;
+    background-color: #FFF2E8;
+    color: #F66303;
+    transition: .2s;
+}
+.button:hover{
+    background-color: #ffe1cf;
+}
+.button:active{
+    background-color: #ffcbac;
+}
+
+@media screen and (max-width: 960px){
+    .wrapper{
+        flex-direction: column;
+        gap: 16px;
+    }
+}

@@ -1,0 +1,14 @@
+.Lists{
+    overflow-y: hidden;
+    display: flex;
+    gap: 40px;
+    height: 100%;
+}
+
+@media screen and (max-width: 960px) {
+    .Lists{
+        overflow-x: hidden;
+        display: flex;
+        gap: 0;
+    }
+}
